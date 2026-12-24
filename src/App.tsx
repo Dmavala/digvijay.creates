@@ -480,7 +480,7 @@ export const App: React.FC = () => {
       </div>
 
       {/* Persistent Designer Watermark across all sections */}
-      <div className="site-watermark font-mono" aria-hidden="true">
+      <div className="site-watermark" aria-hidden="true">
         Designed By Shalmali Kulkarni
       </div>
 
