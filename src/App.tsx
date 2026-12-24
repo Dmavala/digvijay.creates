@@ -479,6 +479,11 @@ export const App: React.FC = () => {
         </SectionFrame>
       </div>
 
+      {/* Persistent Designer Watermark across all sections */}
+      <div className="site-watermark font-mono" aria-hidden="true">
+        Designed By Shalmali Kulkarni
+      </div>
+
       {/* Signature 15-Column Curtain + Red Perspective Shutter Transition */}
       <PageTransitionOverlay
         isTransitioning={isTransitioning}
